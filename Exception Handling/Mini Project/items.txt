@@ -1,0 +1,8 @@
+Pen 20
+Book 100
+Pencil 10
+
+Eraser
+Scale
+
+Discount 15
